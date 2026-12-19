@@ -17,3 +17,8 @@ A clean, synthesizable **SPI Mode 0 (CPOL=0, CPHA=0)** full-duplex master contro
     iverilog -o spi.vvp rtl/spi_master.v tb/tb_spi_master.v
     vvp spi.vvp
     gtkwave spi_master.vcd &
+
+## Simulation Waveform
+SPI Mode 0 (CPOL=0, CPHA=0) master transaction showing `sclk`, `cs_n`, `mosi`/`miso` loopback, and verified received byte.
+
+![SPI Master GTKWave Waveform](docs/spi_master_waveform.png)
